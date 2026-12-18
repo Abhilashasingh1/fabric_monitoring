@@ -14,13 +14,10 @@ details of one Spark run (`nb_optimize_write_practice`).
 Filtered the activities by item type **Notebook** to see all my runs with
 their status (Succeeded, Stopped, Failed) and start time.
 
-![Monitor hub](01-monitor-hub.png)
 
 ### 2. Jobs tab: Jobs, Stages and Tasks
 Opened one run. A Spark run is split into **Jobs → Stages → Tasks**.
 All jobs in this run show **Succeeded**.
-
-![Jobs tab](02-jobs-tab.png)
 
 ### 3 and 4. Spark History Server: stage and task details
 Opened the Spark UI from the **Spark History Server** button.
@@ -28,15 +25,12 @@ Checked the task durations in a stage to look for **data skew** (one task
 much slower than the others). My practice data is small (mostly 1 task per
 stage), so there was no skew.
 
-![Spark UI stage](03-spark-ui-stage.png)
-![Spark UI task](04-spark-ui-task.png)
 
 ### 5. Logs: driver stderr and stdout
 - **stdout** holds normal output such as `print()` lines.
 - **stderr** holds Spark's log stream (INFO, WARN, ERROR).
 - When a Notebook fails, I open driver **stderr** and search for `ERROR`.
 
-![Driver logs](05-driver-logs.png)
 
 ## What I learned
 - The run status was **Stopped (session timed out)** with a duration of
